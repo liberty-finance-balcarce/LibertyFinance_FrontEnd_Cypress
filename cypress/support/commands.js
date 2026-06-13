@@ -23,3 +23,7 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+
+// support son comandos personalizados, funciones que se pueden reutilizar en varios test 
+
+
