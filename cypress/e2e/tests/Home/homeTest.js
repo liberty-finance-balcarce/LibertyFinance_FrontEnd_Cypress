@@ -10,7 +10,7 @@
 
  */
 
-import homePage from "../page/homePage";
+import homePage from "../../page/Home/homePage";
 
 const BASE_URL = "http://localhost:5173";
 
