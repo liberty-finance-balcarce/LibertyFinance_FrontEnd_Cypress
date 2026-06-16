@@ -1,9 +1,11 @@
 import loginPage from "../../page/Login/loginPage";
+import homePage from "../../page/Home/homePage";
 
 const BASE_URL = "http://localhost:5173/";
 
 describe("Login - Inicio de sesión", () => {
   const login = new loginPage();
+  const home = new homePage();
 
   it("Ingreso de credenciales e  inicio de sesión", () => {
     cy.visit(BASE_URL + "login");
@@ -14,5 +16,6 @@ describe("Login - Inicio de sesión", () => {
     cy.wait(400);
     login.buttonSubmitLogin().click();
     cy.wait(400);
+    home.buttonPerfilLink().click();
   });
 });

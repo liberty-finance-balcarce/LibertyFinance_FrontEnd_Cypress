@@ -1,10 +1,10 @@
 export default class loginPage {
   inputDni() {
-    return cy.get('#dni_usuario');
+    return cy.get("#dni_usuario");
   }
 
   inputPassword() {
-    return cy.get('#password');
+    return cy.get("#password");
   }
 
   buttonSubmitLogin() {

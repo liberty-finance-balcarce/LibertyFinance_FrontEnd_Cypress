@@ -19,6 +19,10 @@ export default class homePage {
     return cy.get('a[href="/login"]').contains("Login");
   }
 
+  buttonPerfilLink() {
+    return cy.get('a[href="/dashboard"]');
+  }
+
   buttonRegistrarseLink() {
     return cy.get('a[href="/register"]').contains("Registrarse");
   }
