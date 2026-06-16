@@ -1,5 +1,18 @@
-// TODO:
+import loginPage from "../../page/Login/loginPage";
 
-// Hacer en loginPage la funcion de llenar el input (AHI SE DECLARA QUE INPUT ES)
-// Hacer en loginTest .type() es para ingresar datos, simula la accion del usuario
-// Quedaria: input().type('LO QUE TIENE QUE RELLENAR EN EL INPUT') 
+const BASE_URL = "http://localhost:5173/";
+
+describe("Login - Inicio de sesión", () => {
+  const login = new loginPage();
+
+  it("Ingreso de credenciales e  inicio de sesión", () => {
+    cy.visit(BASE_URL + "login");
+    cy.wait(400);
+    login.inputDni().should("be.visible").type("45645645");
+    cy.wait(400);
+    login.inputPassword().should("be.visible").type("Pass1234*");
+    cy.wait(400);
+    login.buttonSubmitLogin().click();
+    cy.wait(400);
+  });
+});
