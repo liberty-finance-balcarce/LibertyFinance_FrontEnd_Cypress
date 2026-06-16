@@ -64,4 +64,40 @@ export default class homePage {
   buttonFAQSobreTest() {
     return cy.get(":nth-child(6) > summary");
   }
+
+  buttonModalTest() {
+    return cy.get('button[class*="buttonTest"]');
+  }
+
+  testButtonSiguiente() {
+    return cy.get('button[class*="btnNav"]').contains("Siguiente");
+  }
+
+  testButtonAnterior() {
+    return cy.get('button[class*="btnNav"]').contains("Anterior");
+  }
+
+  testButtonVerResultados() {
+    return cy.get('button[class*="btnFinish"]').contains("Ver Resultados");
+  }
+
+  buttonCloseModal() {
+    return cy.get('button[class*="botonCerrar"]').contains("Cerrar");
+  }
+
+  testOptionA() {
+    return cy.get('div[class*="optionsGrid"] button:nth-child(1)');
+  }
+
+  testOptionB() {
+    return cy.get('div[class*="optionsGrid"] button:nth-child(2)');
+  }
+
+  testOptionC() {
+    return cy.get('div[class*="optionsGrid"] button:nth-child(3)');
+  }
+
+  testOptionD() {
+    return cy.get('div[class*="optionsGrid"] button:nth-child(4)');
+  }
 }
