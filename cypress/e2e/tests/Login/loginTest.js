@@ -10,9 +10,9 @@ describe("Login - Inicio de sesión", () => {
   it("Ingreso de credenciales e  inicio de sesión", () => {
     cy.visit(BASE_URL + "login");
     cy.wait(400);
-    login.inputDni().should("be.visible").type("45645645");
+    login.inputDni().should("be.visible").clear().type("88899977");
     cy.wait(400);
-    login.inputPassword().should("be.visible").type("Pass1234*");
+    login.inputPassword().should("be.visible").clear().type("Pass1234*");
     cy.wait(400);
     login.buttonSubmitLogin().click();
     cy.wait(400);
